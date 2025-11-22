@@ -1,0 +1,13 @@
+method,n,runs,time_sec,time_per_run_sec,memory_mb
+Naive,128,10,0.675,0.068,0.31
+Memory Locality Optimization,128,10,0.621,0.062,0.31
+Tiling Optimization,128,10,0.363,0.036,0.31
+Naive,256,10,5.288,0.529,1.54
+Memory Locality Optimization,256,10,4.816,0.482,1.54
+Tiling Optimization,256,10,2.867,0.287,1.55
+Naive,512,10,50.321,5.032,6.14
+Memory Locality Optimization,512,10,45.433,4.543,6.14
+Tiling Optimization,512,10,27.273,2.727,6.14
+Naive,1024,10,461.573,46.157,25.98
+Memory Locality Optimization,1024,10,391.744,39.174,25.98
+Tiling Optimization,1024,10,233.867,23.387,25.98
